@@ -19,3 +19,8 @@ dist/*.zip
 snap.py
 seed_uadat.py
 test_*.py
+
+# Build artifacts & runtime
+dist/
+ua_big.dat
+ruboard-last-seen.txt
