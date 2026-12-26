@@ -1,5 +1,17 @@
 # URL Album 2.0.2
 
+> ## ⚠️ Это старая версия. Новая — [URL Album 2.3.5 и новее](https://github.com/mucronix/url-album-tauri)
+>
+> Программа развивается в другом репозитории: **[скачать последнюю версию](https://github.com/mucronix/url-album-tauri/releases/latest)** · [страница программы](https://mucronix.com/products/windows/url-album)
+>
+> В новой версии есть скриншоты сайтов, расширение для браузера, корзина, поиск дубликатов, интерфейс на русском, украинском и английском. Для Windows 10/11 (64-бит) и отдельная сборка для Windows 7 SP1 (64-бит).
+>
+> **Как перенести закладки:** в этой версии сделайте экспорт в HTML, в новой — импорт из HTML.
+>
+> Версия 2.0.2 остаётся здесь для тех, у кого 32-битная Windows: новая на ней не работает.
+>
+> *English: this is an old version. The current URL Album is here: [github.com/mucronix/url-album-tauri](https://github.com/mucronix/url-album-tauri).*
+
 **Portable менеджер закладок для Windows 7 SP1 / 8.1 / 10 / 11**
 
 Духовный наследник классического URL Album (~2008). Работает на всех версиях Windows начиная с 7 SP1 — без WebView2, без браузера, без зависимостей.
@@ -8,7 +20,7 @@
 
 ## Скачать
 
-**[Релиз v2.0.2 на GitHub](https://github.com/skljar/url-album-2/releases/latest)** — ≈6.5 МБ, portable
+**[Релиз v2.0.2 на GitHub](https://github.com/mucronix/url-album-2/releases/latest)** — ≈6.5 МБ, portable
 
 Распакуй и запусти `URL-Album-2.0.2.exe`. Ничего не устанавливается.
 
@@ -71,7 +83,7 @@
 
 ## Установка
 
-1. Скачайте ZIP со [страницы релизов](https://github.com/skljar/url-album-2/releases/latest)
+1. Скачайте ZIP со [страницы релизов](https://github.com/mucronix/url-album-2/releases/latest)
 2. Распакуйте в любую папку
 3. Запустите `URL-Album-2.0.2.exe`
 
